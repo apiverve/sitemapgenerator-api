@@ -11,7 +11,7 @@ namespace APIVerve.API.SitemapGenerator
     public class SitemapGeneratorQueryOptions
     {
         /// <summary>
-        /// Array of URLs (strings or objects with url, priority, changeFreq, lastMod)
+        /// Array of URLs (strings or objects with url, priority, changeFreq, lastMod). Non-ASCII paths are percent-encoded and international domains punycoded; exact duplicates are dropped
         /// </summary>
         [JsonProperty("urls")]
         public object Urls { get; set; }
@@ -35,7 +35,7 @@ namespace APIVerve.API.SitemapGenerator
         public double? Priority { get; set; }
 
         /// <summary>
-        /// Include lastmod dates in sitemap
+        /// Include lastmod dates in sitemap. URLs without their own lastMod are stamped with the request date, so pass false when you have no real modification dates
         /// </summary>
         [JsonProperty("includeLastMod")]
         public bool? IncludeLastMod { get; set; }
