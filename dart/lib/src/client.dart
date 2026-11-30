@@ -49,11 +49,11 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/sitemapgenerator?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [urls] (required) - Array of URLs (strings or objects with url, priority, changeFreq, lastMod)
+/// * [urls] (required) - Array of URLs (strings or objects with url, priority, changeFreq, lastMod). Non-ASCII paths are percent-encoded and international domains punycoded; exact duplicates are dropped
 /// * [baseUrl] - Base URL to prepend to relative paths [format: url]
 /// * [changeFreq] - Default change frequency
 /// * [priority] - Default priority [min: 0, max: 1]
-/// * [includeLastMod] - Include lastmod dates in sitemap
+/// * [includeLastMod] - Include lastmod dates in sitemap. URLs without their own lastMod are stamped with the request date, so pass false when you have no real modification dates
 class SitemapgeneratorClient {
   final String apiKey;
   final String baseUrl;

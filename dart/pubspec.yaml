@@ -1,6 +1,6 @@
 name: apiverve_sitemapgenerator
 description: "Sitemap Generator is a website sitemap generator API that creates valid XML sitemaps from URL lists following the sitemaps.org protocol for search engine optimization."
-version: 1.2.6
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/sitemapgenerator?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/sitemapgenerator-api/tree/main/dart
 
